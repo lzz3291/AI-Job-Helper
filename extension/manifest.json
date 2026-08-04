@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "AI Job Helper",
+  "version": "1.0",
+  "description": "Extract job links from hiring sites to AI Job Helper.",
+  "permissions": ["activeTab", "storage", "scripting"],
+  "host_permissions": [
+    "http://127.0.0.1:5000/*",
+    "https://www.zhipin.com/*",
+    "https://we.51job.com/*",
+    "https://www.liepin.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "AI Job Helper"
+  }
+}
