@@ -22,3 +22,6 @@ Thumbs.db
 .env
 .venv/
 venv/
+
+# GitHub CLI local
+.gh/
